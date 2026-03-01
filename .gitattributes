@@ -1,0 +1,3 @@
+# Ignora notebooks na contagem de linguagens do GitHub
+*.ipynb linguist-vendored
+
